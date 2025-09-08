@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html, body {
+  background: linear-gradient(180deg, #f5f5f7 0%, #ffffff 100%);
+  color: #1d1d1f;
+}
+
+/* Smooth, Apple-like transitions */
+* { transition: color 120ms ease, background-color 120ms ease, border-color 120ms ease, box-shadow 120ms ease; }
+
+.container-safe {
+  @apply max-w-6xl mx-auto px-4 sm:px-6 lg:px-8;
+}
+
+.card {
+  @apply bg-white rounded-2xl shadow-subtle border border-black/5;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full bg-black/5 px-2.5 py-1 text-xs font-medium text-apple-gray;
+}
+
+body {
+  min-height: 100vh;
+}

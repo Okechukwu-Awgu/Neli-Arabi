@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p1",
+    "slug": "macbook-air-m3",
+    "title": "MacBook Air (M3)",
+    "price": 1099,
+    "location": "Cupertino, CA",
+    "image": "/image/s-l960(10).webp"
+  },
+  {
+    "id": "p2",
+    "slug": "macbook-pro-14-m3-pro",
+    "title": "MacBook Pro 14\" (M3 Pro)",
+    "price": 1999,
+    "location": "San Jose, CA",
+    "image": "/image/s-l960(11).webp"
+  },
+  {
+    "id": "p3",
+    "slug": "macbook-pro-16-m3-max",
+    "title": "MacBook Pro 16\" (M3 Max)",
+    "price": 2999,
+    "location": "San Francisco, CA",
+    "image": "/image/s-l960(12).webp"
+  },
+  {
+    "id": "p4",
+    "slug": "imac-24-m3",
+    "title": "iMac 24\" (M3)",
+    "price": 1299,
+    "location": "Austin, TX",
+    "image": "/image/s-l960(13).webp"
+  },
+  {
+    "id": "p5",
+    "slug": "mac-mini-m2",
+    "title": "Mac mini (M2)",
+    "price": 599,
+    "location": "New York, NY",
+    "image": "/image/s-l960(14).webp"
+  },
+  {
+    "id": "p6",
+    "slug": "mac-studio-m2-max",
+    "title": "Mac Studio (M2 Max)",
+    "price": 1999,
+    "location": "Seattle, WA",
+    "image": "/image/s-l960(15).jpg"
+  },
+  {
+    "id": "p7",
+    "slug": "mac-pro-apple-silicon",
+    "title": "Mac Pro (Apple silicon)",
+    "price": 6999,
+    "location": "Chicago, IL",
+    "image": "/image/s-l960(16).jpg"
+  },
+  {
+    "id": "p8",
+    "slug": "macbook-air-15-m3",
+    "title": "MacBook Air 15\" (M3)",
+    "price": 1299,
+    "location": "Boston, MA",
+    "image": "/image/s-l960(17).jpg"
+  }
+]
